@@ -1,5 +1,18 @@
 # isotropic-mixin-prototype-chain Changelog
 
+## 0.12.2 - 2026-12-29
+
+### Changed
+
+- Fixed the license link in the README. It pointed to a file that doesn't exist.
+- Recommends `node ^26.15.1` / `npm ^11.21.3`.
+
+### Internal
+
+- The `lint` script includes `package.json`.
+
+No runtime behavior changed in this release.
+
 ## 0.12.1 - 2026-08-23
 
 ### Changed
